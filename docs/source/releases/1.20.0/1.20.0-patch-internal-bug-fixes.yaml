@@ -1,0 +1,16 @@
+bug fix:
+- title: 'Change src/makefile f2py line from question mark to caret.'
+  description: |
+    This appears to be the only functional update, otherwise standard formatting/sync updates.
+  files:
+    deleted:
+    - ''
+    moved:
+    - ''
+    added:
+    - ''
+    modified:
+    - 'src/makefile'
+  date:
+    start: 2026-09-18
+    finish: 2026-09-19

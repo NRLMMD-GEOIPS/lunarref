@@ -41,7 +41,7 @@ $(LIB)/config.o:
 ### Actual build commands for *.so (f2py) and *.o (gfortran) files
 $(LIB)/lib%.so: %.f90
 	mkdir -p $(INC) $(LIB)
-	f2py $(F2PCFLAGS) -m lib$* -c $?
+	f2py $(F2PCFLAGS) -m lib$* -c $^
 	touch $(LIB)/__init__.py
 	mv lib$**.so $(LIB)/lib$*.so
 
